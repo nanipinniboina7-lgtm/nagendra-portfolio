@@ -1,0 +1,68 @@
+import { Card, CardContent } from "@/components/ui/card";
+import { Button } from "@/components/ui/button";
+import { Mail, Phone, Leaf, FlaskConical, BarChart3, GraduationCap } from "lucide-react";
+import { motion } from "framer-motion";
+
+
+export default function NagendraPortfolio() {
+return (
+<div className="min-h-screen bg-gradient-to-br from-green-50 via-white to-green-100 text-gray-800">
+{/* Header */}
+<header className="sticky top-0 z-50 bg-green-800 text-white shadow-xl">
+<div className="max-w-7xl mx-auto flex justify-between items-center p-6">
+<h1 className="text-3xl font-bold tracking-wide">Dr. Nagendra Pinniboina</h1>
+<nav className="space-x-6 text-sm font-medium">
+<a href="#about" className="hover:text-green-200">About</a>
+<a href="#work" className="hover:text-green-200">Work</a>
+<a href="#research" className="hover:text-green-200">Research</a>
+<a href="#contact" className="hover:text-green-200">Contact</a>
+</nav>
+</div>
+</header>
+
+
+{/* Hero Section */}
+<section className="max-w-7xl mx-auto grid md:grid-cols-2 gap-10 p-12 items-center">
+<motion.div initial={{ opacity: 0, y: 30 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 0.8 }}>
+<h2 className="text-5xl font-extrabold mb-4 leading-tight">
+Agricultural Scientist & Bio-input Researcher
+</h2>
+<p className="text-lg mb-6">
+Expertise in Biofertilizers, Biostimulants, Field Trials, Microbial Cultures,
+and Sustainable Agriculture Innovations.
+</p>
+<Button className="bg-green-700 hover:bg-green-900 text-lg px-6 py-3 rounded-2xl">
+View My Work
+</Button>
+</motion.div>
+<motion.div initial={{ scale: 0.9 }} animate={{ scale: 1 }} transition={{ duration: 0.8 }}>
+<img
+src="https://images.unsplash.com/photo-1625246333195-78d9c38ad449"
+alt="Agriculture Research"
+className="rounded-3xl shadow-2xl"
+/>
+</motion.div>
+</section>
+
+
+{/* About Section */}
+<section id="about" className="bg-white py-16">
+<div className="max-w-6xl mx-auto text-center">
+<h3 className="text-3xl font-bold mb-6">About Me</h3>
+<p className="text-lg leading-relaxed max-w-4xl mx-auto">
+I am an agriculture and biotechnology professional actively involved in
+bio-efficacy trials, microbial formulation development, pot and field
+experiments, and agri-input product validation. My work bridges
+laboratory research with real-world farming applications.
+</p>
+</div>
+</section>
+
+
+{/* Work Section */}
+<section id="work" className="py-16 bg-green-50">
+<div className="max-w-7xl mx-auto">
+<h3 className="text-3xl font-bold text-center mb-10">Professional Work</h3>
+<div className="grid md:grid-cols-3 gap-8">
+<Card className="rounded-3xl shadow-lg">
+<CardContent className="p-6 text-center">
